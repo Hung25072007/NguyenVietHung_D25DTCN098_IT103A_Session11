@@ -1,0 +1,106 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+}
+
+header {
+    background-color: #c0392b;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.nav a {
+    font-weight: 400;
+    font-size: 16px;
+    text-decoration: none;
+    color: #ffffff;
+    margin-left: 20px;
+}
+
+.pho {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 40px;
+}
+
+.pho h1 {
+    max-width: 600px;
+    font-size: 40px;
+    text-align: left;
+}
+
+.pho img {
+    width: 475px;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.pho-text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.menu h3 {
+    width: 100%;
+    text-align: center;
+    color: #c0392b;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.food {
+    padding: 15px;
+    width: 300px;
+    height: 280px;
+    border-radius: 8px;
+    background-color: #fff9f5;
+}
+
+.name {
+    text-align: center;
+    font-weight: bold;
+    font-size: 18.7px;
+    margin: 10px;
+}
+
+.price {
+    text-align: center;
+    color:#c0392b;
+    font-weight: bold;
+    font-size: 19.1px;
+    margin: 10px;
+}
+
+footer {
+    width: 100%;
+    height: 70px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+}
